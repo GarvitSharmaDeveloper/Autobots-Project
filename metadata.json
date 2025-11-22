@@ -1,0 +1,7 @@
+{
+  "name": "Autobridge Incident Copilot",
+  "description": "An intelligent incident-management copilot that orchestrates root-cause analysis, evidence gathering, and compliance using a multi-agent framework.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
